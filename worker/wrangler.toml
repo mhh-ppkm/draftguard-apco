@@ -1,0 +1,8 @@
+name = "draftguard-assist"
+main = "draftguard-proxy.js"
+compatibility_date = "2025-06-01"
+
+[vars]
+ALLOWED_ORIGINS = "https://mhh-ppkm.github.io"
+MODEL = "claude-opus-5-5"
+MAX_TOKENS = "2000"
