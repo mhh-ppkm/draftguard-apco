@@ -3,8 +3,7 @@
 window.DG_CONFIG = {
   // The same app hosted on Claude. Signed-in Claude users can use DraftGuard Assist there.
   // Share it from claude.ai (Share > anyone with the link) before giving this link to APCO.
-  claudeLink: 'https://claude.ai/artifact/6CyTpWBy3aLZSr7BY8Ls2T',
-
+  
   // Optional trial server (see worker/README.md). Paste its URL here, for example
   // 'https://draftguard-assist.<your-subdomain>.workers.dev'. Leave empty to skip it.
   assistantEndpoint: '',
